@@ -1,0 +1,198 @@
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modal {
+  background: white;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  animation: slideUp 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px) scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+.modalHeader {
+  padding: 20px 24px 16px;
+  border-bottom: 1px solid #e5e5e7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modalTitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #8e8e93;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s;
+  line-height: 1;
+}
+
+.closeButton:hover {
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+}
+
+.modalBody {
+  padding: 24px;
+}
+
+.message {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #424245;
+}
+
+.modalFooter {
+  padding: 20px 24px 24px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  border-top: 1px solid #e5e5e7;
+}
+
+.cancelButton,
+.confirmButton {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+  min-width: 80px;
+  text-align: center;
+}
+
+.cancelButton {
+  background: #f5f5f7;
+  color: #1d1d1f;
+}
+
+.cancelButton:hover {
+  background: #e5e5e7;
+}
+
+.confirmButton {
+  background: #007aff;
+  color: white;
+}
+
+.confirmButton:hover {
+  background: #0056cc;
+  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+}
+
+.confirmButton:active {
+  transform: scale(0.98);
+}
+
+/* Типы модалок */
+.modal.warning .confirmButton {
+  background: #ff3b30;
+}
+
+.modal.warning .confirmButton:hover {
+  background: #d70015;
+  box-shadow: 0 4px 12px rgba(255, 59, 48, 0.3);
+}
+
+.modal.info .confirmButton {
+  background: #34c759;
+}
+
+.modal.info .confirmButton:hover {
+  background: #248a3d;
+  box-shadow: 0 4px 12px rgba(52, 199, 89, 0.3);
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .modal {
+    background: #1d1d1f;
+    border: 1px solid #2c2c2e;
+  }
+
+  .modalHeader {
+    border-bottom-color: #2c2c2e;
+  }
+
+  .modalTitle {
+    color: #f5f5f7;
+  }
+
+  .closeButton {
+    color: #8e8e93;
+  }
+
+  .closeButton:hover {
+    background-color: #2c2c2e;
+    color: #f5f5f7;
+  }
+
+  .message {
+    color: #d1d1d6;
+  }
+
+  .modalFooter {
+    border-top-color: #2c2c2e;
+  }
+
+  .cancelButton {
+    background: #2c2c2e;
+    color: #f5f5f7;
+  }
+
+  .cancelButton:hover {
+    background: #3a3a3c;
+  }
+}

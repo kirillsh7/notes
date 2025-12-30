@@ -1,0 +1,28 @@
+{
+  "name": "Notes App",
+  "short_name": "Notes",
+  "description": "Заметки в стиле macOS с оффлайн режимом",
+  "theme_color": "#667eea",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Новая заметка",
+      "short_name": "Новая",
+      "description": "Создать новую заметку",
+      "url": "/?new=true"
+    }
+  ],
+  "categories": ["productivity", "utilities"]
+}

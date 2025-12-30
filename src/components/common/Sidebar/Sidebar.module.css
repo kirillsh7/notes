@@ -1,0 +1,70 @@
+.sidebar {
+  width: 320px;
+  background: rgba(242, 242, 242, 0.95);
+  backdrop-filter: blur(10px);
+  border-right: 1px solid rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebarHeader {
+  padding: 20px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sidebarTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebarTitle h2 {
+  margin: 0;
+  font-weight: 600;
+  font-size: 20px;
+  color: #333;
+}
+
+.notesIcon {
+  font-size: 24px;
+}
+
+.sidebarActions {
+  display: flex;
+  gap: 10px;
+}
+
+.newNoteBtn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.newNoteBtn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.sidebarFooter {
+  padding: 19px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.notesCount {
+  font-size: 12px;
+  color: #999;
+  text-align: center;
+}
